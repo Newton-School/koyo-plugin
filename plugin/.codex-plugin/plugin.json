@@ -1,0 +1,17 @@
+{
+  "name": "koyo",
+  "version": "0.18.0",
+  "description": "Connects Codex to Koyo (hiring / ATS) through Koyo's remote MCP server with browser sign-in, plus skills for creating openings, opening reviews, candidate briefs and your daily queue. Reads run straight away; risky changes show a preview and wait for your yes.",
+  "author": {
+    "name": "Koyo"
+  },
+  "keywords": ["koyo", "hiring", "ats", "recruiting", "mcp"],
+  "skills": "./skills/",
+  "mcpServers": "./.codex-mcp.json",
+  "interface": {
+    "displayName": "Koyo",
+    "shortDescription": "Work your Koyo openings, candidates and interviews",
+    "category": "Productivity",
+    "defaultPrompt": ["What's on my plate in Koyo?"]
+  }
+}

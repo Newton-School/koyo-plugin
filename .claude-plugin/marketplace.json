@@ -1,0 +1,16 @@
+{
+  "name": "koyo",
+  "description": "Koyo hiring (ATS) plugins for Claude Code and Codex",
+  "owner": {
+    "name": "Koyo"
+  },
+  "plugins": [
+    {
+      "name": "koyo",
+      "source": "./plugin",
+      "description": "Work your Koyo openings, pipelines, candidates, interviews and to-dos from Claude Code: read, triage and act (risky changes ask first), with skills for creating openings, reviews and briefs",
+      "category": "productivity",
+      "tags": ["hiring", "ats", "recruiting", "mcp"]
+    }
+  ]
+}

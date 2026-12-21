@@ -1,0 +1,19 @@
+{
+  "name": "koyo",
+  "displayName": "Koyo",
+  "version": "0.18.0",
+  "description": "Connects Claude Code to Koyo (hiring / ATS) through Koyo's remote MCP server with browser sign-in, plus skills for creating openings, opening reviews, candidate briefs and your daily queue. Reads run straight away; risky changes show a preview and wait for your yes.",
+  "author": {
+    "name": "Koyo",
+    "email": "support@heykoyo.com",
+    "url": "https://heykoyo.com"
+  },
+  "homepage": "https://heykoyo.com",
+  "repository": "https://github.com/Newton-School/koyo-plugin",
+  "license": "MIT",
+  "keywords": ["koyo", "hiring", "ats", "recruiting", "mcp"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://github.com/Newton-School/koyo-plugin/blob/main/plugin/README.md",
+  "privacyPolicyUrl": "https://heykoyo.com/privacy-policy",
+  "termsOfServiceUrl": "https://heykoyo.com/terms-of-service"
+}

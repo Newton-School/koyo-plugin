@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "koyo": {
+      "type": "http",
+      "url": "https://ats.heykoyo.com/mcp"
+    }
+  }
+}
