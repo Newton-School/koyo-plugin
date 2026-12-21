@@ -25,7 +25,7 @@ Or add Koyo's own marketplace:
 
 ```
 /plugin marketplace add Newton-School/koyo-plugin
-/plugin install koyo@koyo
+/plugin install koyo@heykoyo
 ```
 
 ## Sign in

@@ -11,7 +11,7 @@ machine.
 
 ```
 /plugin marketplace add Newton-School/koyo-plugin
-/plugin install koyo@koyo
+/plugin install koyo@heykoyo
 ```
 
 Then run `/mcp`, pick **koyo** and sign in to Koyo.

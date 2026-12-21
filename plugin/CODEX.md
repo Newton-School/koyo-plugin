@@ -14,7 +14,7 @@ Clone (or unzip) koyo-plugin somewhere it can stay (not Downloads), then run:
 
 ```
 codex plugin marketplace add /path/to/koyo-plugin
-codex plugin add koyo@koyo
+codex plugin add koyo@heykoyo
 ```
 
 - **Only have the Codex app?** Its command-line tool is `/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex`.
@@ -51,7 +51,7 @@ under Settings → Connected AI apps. Then **start a new Codex chat**.
 ## Updating
 
 Codex keeps its own copy of the plugin. After pulling (or unzipping) a new version of koyo-plugin:
-1. Run `codex plugin add koyo@koyo` again.
+1. Run `codex plugin add koyo@heykoyo` again.
 2. Start a new chat.
 
 ## Which Koyo
